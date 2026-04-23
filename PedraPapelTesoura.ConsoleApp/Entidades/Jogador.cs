@@ -6,9 +6,9 @@ public static class Jogador
     {
         int escolhaJogador;
 
-        do // vai executar pelo menos uma vez
+        do
         {
-            // Console.Clear();
+            Console.Clear();
             Console.WriteLine("-----------------------------");
             Console.WriteLine("Pedra, Papel, Tesoura");
             Console.WriteLine("-----------------------------");
